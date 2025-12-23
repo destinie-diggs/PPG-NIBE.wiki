@@ -10,7 +10,7 @@ The following quality control (QC) steps were applied to ensure the curated data
 - **Purpose:** Ensure data reliability and traceability.  
 - **Implementation:**  
   - All data were obtained from the published VitalDB dataset.  
-  - Each case is identified by a unique `caseid` to guarantee correct matching across data sources.
+  - Each case is identified by a unique caseid to guarantee correct matching across data sources.
 
 ##
 
