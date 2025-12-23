@@ -11,21 +11,6 @@ __Dataset Collection:__ The data was obtained from non-cardiac (general, thoraci
   
 __Dataset Reliability:__ The acquisition and release of the data was approved by the Institutional Review Board of Seoul National University Hospital (H-1408-101-605). The study was also registered at clinicaltrials.gov (NCT02914444). 
 
-## 
-<div align="center">
-
-**Table 1. Dataset Description and Sample Characteristics [1]**
-
-</div>
-
- | Category                         | Description                                                                                                  |
-|----------------------------------|--------------------------------------------------------------------------------------------------------------|
-| Measurement(s)                   | Vital signs of patients during surgery; perioperative patient information                                    |
-| Technology Type(s)               | Vital Signs Measurement; Electronic Medical Record                                                            |
-| Factor Type(s)                   | Vital signs data including various numeric and waveform data acquired from multiple patient monitors; perioperative patient information acquired from the electronic medical record system |
-| Sample Characteristic – Organism | *Homo sapiens*                                                                                                |
-| Sample Characteristic – Environment | Hospital                                                                                                  |
-| Sample Characteristic – Location | South Korea                                                                                                   |
 
 ##
 ### Dataset Structure/Organization
@@ -34,6 +19,13 @@ __Dataset Reliability:__ The acquisition and release of the data was approved by
 * In addition, individual **track data** files are provided for each signal or numeric channel.
 
 * This structure allows comprehensive access to perioperative patient data and corresponding physiological signals.
+
+## 
+<div align="center">
+
+**Table 1. Dataset File Description [1]**
+
+</div>
 
 | Attribute / File Type       | Clinical Information                                                                                   | Laboratory Results                                                                                      | Track List                                                                                               | Track Data                                                                                              |
 |-----------------------------|-------------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------|
