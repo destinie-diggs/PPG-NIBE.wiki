@@ -36,21 +36,21 @@ The following quality control (QC) steps were applied to ensure the curated data
   - Waveform segments were checked for expected length and numeric integrity.  
   - Any segments containing NaNs or obvious artifacts were removed.
 
----
+##
 
 ### 5. **Temporal Alignment**
 - **Purpose:** Match physiological signals with reference measurements.  
 - **Implementation:**  
   - PPG waveforms were time-matched to corresponding blood glucose measurement timestamps.
 
----
+##
 
 ### 6. **Standardization & Organization**
 - **Purpose:** Facilitate reproducibility and programmatic access.  
 - **Implementation:**  
   - Consistent file naming (`row_<X>_case_<Y>ppg.csv`) and directory structure were enforced.
 
----
+##
 
 ### 7. **Validation Checks**
 - **Purpose:** Verify completeness and detect processing errors.  
@@ -58,20 +58,13 @@ The following quality control (QC) steps were applied to ensure the curated data
   - Automated scripts confirm that all expected rows exist.  
   - Summary statistics of valid and discarded samples were generated for transparency.
 
----
+##
 
 ### 8. **Documentation & Transparency**
 - **Purpose:** Allow users to understand and reproduce the dataset.  
 - **Implementation:**  
   - All preprocessing and QC steps are fully documented in this repository.  
   - Scripts are provided to reproduce the curated dataset from the raw data.
-
----
-
-### Summary
-
-
-
 
 ##
 
