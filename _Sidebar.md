@@ -2,5 +2,5 @@
 * [[Home]]
 * [[VitalDB Open Dataset]]
 * PPG-NIBE
-    * [[Data_Selection]]
+    * [[Data Selection]]
     * [[Data Quality Control]]
