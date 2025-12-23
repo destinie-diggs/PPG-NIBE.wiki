@@ -22,7 +22,7 @@ The acquisition and release of the data was approved by the Institutional Review
 
 <div align="center">
 
-**Table 1. Dataset File Description [1]**
+**Table 1. Dataset File Description **
 
 </div>
 
