@@ -8,8 +8,7 @@ This dataset contains high-resolution multi-parameter data from 6,388 cases incl
  * 73 perioperative clinical parameters.
  * 34 time-series laboratory result parameters.  
 
-__Dataset Collection:__ The data was obtained from non-cardiac (general, thoracic, urologic, and gynaecologic) surgery patients who underwent routine or emergency surgery in 10 out of 31 operating rooms of Seoul National University Hospital, Seoul, Republic of Korea. 
-
+__Dataset Collection:__ The data was obtained from non-cardiac (general, thoracic, urological, and gynecological) surgery patients who underwent routine or emergency operation at Seoul National University Hospital, Seoul, Korea from Aug 2016 to Jun 2017. 
   
 __Dataset Reliability:__ The acquisition and release of the data was approved by the Institutional Review Board of Seoul National University Hospital (H-1408-101-605). The study was also registered at clinicaltrials.gov (NCT02914444). 
 
@@ -33,8 +32,8 @@ __Dataset Reliability:__ The acquisition and release of the data was approved by
 ## Dataset Structure/Organization
  
 
-* Clinical Information 
-* Track list
+* Clinical Information -- patient-related perioperative data to help interpret biosignal data. This file consists of caseid and subjected, and 72 clinical parameters including case file information, demographic data, outcomes, preoperative laboratory data, and surgery and anesthesia related data.
+* Track list -- 
 * Track data
 * Laboratory results
 
