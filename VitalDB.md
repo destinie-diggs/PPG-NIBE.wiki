@@ -1,4 +1,3 @@
----
 # VitalDB Open Dataset
 ---
 
