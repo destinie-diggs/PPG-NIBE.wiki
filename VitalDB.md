@@ -13,6 +13,16 @@ __Dataset Collection:__ The data was obtained from non-cardiac (general, thoraci
   
 __Dataset Reliability:__ The acquisition and release of the data was approved by the Institutional Review Board of Seoul National University Hospital (H-1408-101-605). The study was also registered at clinicaltrials.gov (NCT02914444). 
 
+ | Category                         | Description                                                                                                  |
+|----------------------------------|--------------------------------------------------------------------------------------------------------------|
+| Measurement(s)                   | Vital signs of patients during surgery; perioperative patient information                                    |
+| Technology Type(s)               | Vital Signs Measurement; Electronic Medical Record                                                            |
+| Factor Type(s)                   | Vital signs data including various numeric and waveform data acquired from multiple patient monitors; perioperative patient information acquired from the electronic medical record system |
+| Sample Characteristic – Organism | *Homo sapiens*                                                                                                |
+| Sample Characteristic – Environment | Hospital                                                                                                  |
+| Sample Characteristic – Location | South Korea                                                                                                   |
+
+
 <sub><sup>Lee HC, Park Y, Yoon SB, Yang SM, Park D, Jung CW. VitalDB, a high-fidelity multi-parameter vital signs database in surgical patients. Sci Data. 2022 Jun 8;9(1):279. doi: 10.1038/s41597-022-01411-5. PMID: 35676300; PMCID: PMC9178032.</sup></sub>
 
 
