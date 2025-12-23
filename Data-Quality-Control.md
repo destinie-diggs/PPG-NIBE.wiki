@@ -6,6 +6,16 @@ The PPG-NIBE dataset has been curated with strict quality control procedures, in
 ##
 ### Quality Control for the Curated Dataset
 During the creation of this curated dataset, several quality control steps were applied to ensure the data are reliable, consistent, and ready for downstream analysis:
+| QC Step                     | Purpose                                                                                   | Implementation                                                                                               |
+|------------------------------|-------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------|
+| Data Provenance              | Ensure data reliability and traceability                                                  | All data obtained from the published VitalDB dataset; each case identified by unique `caseid`.             |
+| Inclusion Criteria           | Retain only relevant samples and features                                                | Samples included based on application-specific criteria; incomplete or irrelevant data excluded.            |
+| Missing Data Handling        | Prevent incomplete data from biasing results                                             | Rows with missing PPG waveforms or blood glucose measurements were removed; timestamps verified for alignment. |
+| Signal Quality               | Ensure physiological signals are valid and usable                                        | Waveform segments checked for expected length and numeric integrity; NaNs and artifacts removed.            |
+| Temporal Alignment           | Match signals with reference measurements                                                | PPG waveforms time-matched to blood glucose measurement timestamps.                                         |
+| Standardization & Organization | Facilitate reproducibility and programmatic access                                      | Consistent file naming (`row_<X>_case_<Y>ppg.csv`) and directory structure enforced.                        |
+| Validation Checks            | Verify completeness and detect processing errors                                         | Scripts confirm expected rows exist; summary statistics generated for discarded and valid samples.         |
+| Documentation & Transparency | Allow users to understand and reproduce the dataset                                      | All preprocessing and QC steps documented; scripts provided for reproducing the curated dataset.          |
 
 
 ##
