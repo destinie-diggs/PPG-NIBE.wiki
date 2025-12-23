@@ -1,5 +1,4 @@
 # VitalDB Open Dataset
----
 ## Introduction
 
 {% comment %}
