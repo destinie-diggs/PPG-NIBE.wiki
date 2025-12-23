@@ -12,14 +12,6 @@ __Dataset Collection:__ The data was obtained from non-cardiac (general, thoraci
 
 </div>
 
- | Category                         | Description                                                                                                  |
-|----------------------------------|--------------------------------------------------------------------------------------------------------------|
-| Measurement(s)                   | Vital signs of patients during surgery; perioperative patient information                                    |
-| Technology Type(s)               | Vital Signs Measurement; Electronic Medical Record                                                            |
-| Factor Type(s)                   | Vital signs data including various numeric and waveform data acquired from multiple patient monitors; perioperative patient information acquired from the electronic medical record system |
-| Sample Characteristic – Organism | *Homo sapiens*                                                                                                |
-| Sample Characteristic – Environment | Hospital                                                                                                  |
-| Sample Characteristic – Location | South Korea                                                                                                   |
 
 ##
 ### Dataset Structure/Organization
