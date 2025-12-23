@@ -3,9 +3,10 @@
 
 The VitalDB (Vital Signs DataBase) is an open dataset created specifically to facilitate machine learning studies related to monitoring vital signs in surgical patients. 
 
-This dataset contains high-resolution multi-parameter data from 6,388 cases including: * 486,451 waveform and numeric data tracks of 196 intraoperative monitoring parameters.
-* 73 perioperative clinical parameters.
-* 34 time-series laboratory result parameters.  
+This dataset contains high-resolution multi-parameter data from 6,388 cases including:
+ * 486,451 waveform and numeric data tracks of 196 intraoperative monitoring parameters.
+ * 73 perioperative clinical parameters.
+ * 34 time-series laboratory result parameters.  
 
 Dataset Collection: 
 The data was obtained from non-cardiac (general, thoracic, urologic, and gynaecologic) surgery patients who underwent routine or emergency surgery in 10 out of 31 operating rooms of Seoul National University Hospital, Seoul, Republic of Korea. 
