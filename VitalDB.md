@@ -1,12 +1,5 @@
 ---
-title: VitalDB Open Dataset
-shortTitle: <subject> # Max 31 characters
-intro: 'Article intro. Highlight that the guide is quick and to the point.'
-type: quick_start
-topics:
-  - <topic> # One or more from list of allowed topics: https://github.com/github/docs/blob/main/data/allowed-topics.ts
-versions:
-  - <version>
+# VitalDB Open Dataset
 ---
 
 {% comment %}
