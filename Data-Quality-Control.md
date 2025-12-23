@@ -1,6 +1,6 @@
 ### Introduction
 
-For the curation of the PPG-NIBE dataset, an application-specific data selection and curation process was employed to construct a focused sub-dataset from the original VitalDB Dataset. Features were selected based on domain relevance, signal availability, and data quality, with explicit inclusion and exclusion criteria applied to ensure consistency and reproducibility.
+The PPG-NIBE dataset has been curated with strict quality control procedures, including inclusion/exclusion criteria, waveform validation, temporal alignment checks, and standardized storage. Only high-quality, time-matched PPG and clinical data are included, ensuring the dataset is reliable and ready for analysis.
 
 
 ##
