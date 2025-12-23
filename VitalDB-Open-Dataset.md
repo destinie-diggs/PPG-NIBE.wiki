@@ -11,13 +11,6 @@ __Dataset Collection:__ The data was obtained from non-cardiac (general, thoraci
   
 __Dataset Reliability:__ The acquisition and release of the data was approved by the Institutional Review Board of Seoul National University Hospital (H-1408-101-605). The study was also registered at clinicaltrials.gov (NCT02914444). 
 
-
-### Dataset Collection: 
-The data was obtained from non-cardiac (general, thoracic, urological, and gynecological) surgery patients who underwent routine or emergency operation at Seoul National University Hospital, Seoul, Korea from Aug 2016 to Jun 2017. 
-  
-### Dataset Reliability: 
-The acquisition and release of the data was approved by the Institutional Review Board of Seoul National University Hospital (H-1408-101-605). The study was also registered at clinicaltrials.gov (NCT02914444). 
-
 ## Dataset Structure/Organization
 * VitalDB is organized into **three main files**, each containing data for all cases: **clinical information**, **laboratory results**, and **track list**. 
 
