@@ -16,8 +16,8 @@ __Dataset Collection:__ The data was obtained from non-cardiac (general, thoraci
 ##
 ### Selected Data
 For each case the following data was chosen based on relevancy.
-* __Case ID__ - random surgery case identifiers (caseid) were assigned to the cases (1–6,388).
-    * This datapoint was selected in order to easily identify each case to ensure the correct data is matched.
+* __Case ID__ - in VitalDB random surgery case identifiers (caseid) were assigned to the cases (1–6,388).
+    * This datapoint was included in order to easily identify each case to ensure the correct data is matched.
 * __Blood glucose level__ - invasively measured blood glucose level using chemical blood test.
     * This datapoint can be used as the reference ground truth blood glucose level for model training and verification.
     * The time at which each blood glucose level was taken is also included to ensure time matching of data.
