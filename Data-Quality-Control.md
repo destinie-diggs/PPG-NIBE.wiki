@@ -66,9 +66,7 @@ The following quality control (QC) steps were applied to ensure the curated data
   - All preprocessing and QC steps are fully documented in this repository.  
   - Scripts are provided to reproduce the curated dataset from the raw data.
 
-##
-
-### References
+## References
 [1] Lombardi, S., Bocchi, L., and Francia, P. 2024. Photoplethysmography and artificial intelligence for blood glucose level estimation in diabetic patients: A scoping review. IEEE Access, 12, 178982–178996. doi: 10.1109/ACCESS.2024.3508467
 
 [2] Young, L., Wang, D., and Gong, N. 2025. Low-cost wearable edge-AI device for diabetes management. Proceedings of the Great Lakes Symposium on VLSI (GLSVLSI ’25), 238–244. https://doi.org/10.1145/3716368.3735270
