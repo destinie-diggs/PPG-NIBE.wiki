@@ -75,6 +75,6 @@ The following quality control (QC) steps were applied to ensure the curated data
 
 <div align="center">
 
-[<< Previous Page](Data-Selection) | [Next Page >>]()
+[<< Previous Page](Data-Selection) | [Next Page >>](Data-Curation-Pipeline)
 
 </div>
