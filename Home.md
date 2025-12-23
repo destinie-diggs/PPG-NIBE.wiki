@@ -3,4 +3,4 @@ Welcome to the PPG-NIBE Wiki Home
 
 Contents:
 * [[Home]]
-* [[VitalDB]]
+* [[VitalDB Open Dataset]]
