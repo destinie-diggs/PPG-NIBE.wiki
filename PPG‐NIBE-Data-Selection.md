@@ -14,8 +14,13 @@ __Dataset Collection:__ The data was obtained from non-cardiac (general, thoraci
 
 
 ##
-### Dataset Structure/Organization
- 
+### Selected Data
+For each case the following data was chosen based on relevancy.
+* __Case ID__ - random surgery case identifiers (caseid) were assigned to the cases (1–6,388).
+    * This datapoint was selected in order to easily identify each case to ensure the correct data is matched.
+* Case-id
+* Blood glucose level
+*
 
 * __Clinical Information__ - patient-related perioperative data to help interpret biosignal data. This file consists of caseid and subjected, and 72 clinical parameters including case file information, demographic data, outcomes, preoperative laboratory data, and surgery and anesthesia related data.
 * __Track list__ - each row consists of a case identifier (caseid), data track name (tname; Device name/Parameter name), and a 40-digit hexadecimal track identifier (tid) that is a unique address for an individual data track. 
