@@ -1,9 +1,9 @@
-### Introduction
+## Introduction
 The dataset has been curated with strict quality control procedures, including inclusion/exclusion criteria, waveform validation, temporal alignment checks, and standardized storage. 
 
 Only high-quality, time-matched PPG and clinical data are included, ensuring the dataset is reliable and ready for analysis.
 
-### Quality Control for Curated Dataset
+## Quality Control for Curated Dataset
 The following quality control (QC) steps were applied to ensure the curated dataset is reliable, consistent, and reproducible.
 
 ### 1. **Data Provenance**
