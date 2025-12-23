@@ -24,17 +24,6 @@ For each case the following data was chosen based on relevancy.
 | Patient Demographics    | Height, weight, age, sex, BMI, and diabetes diagnosis status.                                                                       | Demographic factors can influence PPG signals and have been shown to improve non-invasive blood glucose estimation.    |
 | PPG Waveform            | Photoplethysmography (PPG) waveform segment time-matched to the corresponding blood glucose measurement.                          | Provides the physiological signal input for analysis and modeling relative to glucose reference values.               |
 
-* __Case ID__ - in VitalDB random surgery case identifiers (caseid) were assigned to the cases (1–6,388).
-    * This datapoint was included in order to easily identify each case to ensure the correct data is matched.
-* __Blood glucose level__ - invasively measured blood glucose level using chemical blood test.
-    * This datapoint can be used as the reference ground truth blood glucose level for model training and verification.
-    * The time at which each blood glucose level was taken is also included to ensure time matching of data.
-
-* __Patients Demographics__ - height, weight, age, sex, bmi, diabetes diagnosis status. 
-    * Research suggests including patient demographic info along with physiological data can improve results for NIBE methods as these factors can influence one's PPG signal readings [1]. 
-
-* __PPG Waveform__ - time-matched to the lab glucose sample.
-
 ### Time-matching
 Among the parameters, “casestart” is the time the patient’s case file recording started, and the value is always “0”. All time-series data in the VitalDB dataset is anonymized in seconds using the casestart time as a reference point. 
 
