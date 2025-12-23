@@ -20,15 +20,11 @@ The following quality control (QC) steps were applied to ensure the curated data
   - All data were obtained from the published VitalDB dataset.  
   - Each case is identified by a unique `caseid` to guarantee correct matching across data sources.
 
----
-
 ### 2. **Inclusion Criteria**
 - **Purpose:** Retain only samples and features relevant to the application.  
 - **Implementation:**  
   - Samples were included based on application-specific criteria.  
   - Incomplete or irrelevant data were excluded.
-
----
 
 ### 3. **Missing Data Handling**
 - **Purpose:** Prevent incomplete data from biasing results.  
