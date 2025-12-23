@@ -13,7 +13,6 @@ __Dataset Collection:__ The data was obtained from non-cardiac (general, thoraci
   
 __Dataset Reliability:__ The acquisition and release of the data was approved by the Institutional Review Board of Seoul National University Hospital (H-1408-101-605). The study was also registered at clinicaltrials.gov (NCT02914444). 
 
-## Dataset Structure
 <div align="center">
 
 **Table 1. Dataset Description and Sample Characteristics [1]**
@@ -30,7 +29,7 @@ __Dataset Reliability:__ The acquisition and release of the data was approved by
 | Sample Characteristic – Location | South Korea                                                                                                   |
 
 
-## Step one: Action the user will take
+## Dataset Structure
 
 {% comment %}
 In one sentence, describe what the user will do in this step
