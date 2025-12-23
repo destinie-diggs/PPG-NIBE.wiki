@@ -8,19 +8,77 @@ The PPG-NIBE dataset has been curated with strict quality control procedures:
 
 Only high-quality, time-matched PPG and clinical data are included, ensuring the dataset is reliable and ready for analysis.
 
-##
-### Quality Control for the Curated Dataset
-During the creation of this curated dataset, several quality control steps were applied to ensure the data are reliable, consistent, and ready for downstream analysis:
-| QC Step                     | Purpose                                                                                   | Implementation                                                                                               |
-|------------------------------|-------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------|
-| Data Provenance              | Ensure data reliability and traceability                                                  | All data obtained from the published VitalDB dataset; each case identified by unique `caseid`.             |
-| Inclusion Criteria           | Retain only relevant samples and features                                                | Samples included based on application-specific criteria; incomplete or irrelevant data excluded.            |
-| Missing Data Handling        | Prevent incomplete data from biasing results                                             | Rows with missing PPG waveforms or blood glucose measurements were removed; timestamps verified for alignment. |
-| Signal Quality               | Ensure physiological signals are valid and usable                                        | Waveform segments checked for expected length and numeric integrity; NaNs and artifacts removed.            |
-| Temporal Alignment           | Match signals with reference measurements                                                | PPG waveforms time-matched to blood glucose measurement timestamps.                                         |
-| Standardization & Organization | Facilitate reproducibility and programmatic access                                      | Consistent file naming (`row_<X>_case_<Y>ppg.csv`) and directory structure enforced.                        |
-| Validation Checks            | Verify completeness and detect processing errors                                         | Scripts confirm expected rows exist; summary statistics generated for discarded and valid samples.         |
-| Documentation & Transparency | Allow users to understand and reproduce the dataset                                      | All preprocessing and QC steps documented; scripts provided for reproducing the curated dataset.          |
+# Quality Control for Curated Dataset
+
+The following quality control (QC) steps were applied to ensure the curated dataset is reliable, consistent, and reproducible.
+
+---
+
+## 1. **Data Provenance**
+- **Purpose:** Ensure data reliability and traceability.  
+- **Implementation:**  
+  - All data were obtained from the published VitalDB dataset.  
+  - Each case is identified by a unique `caseid` to guarantee correct matching across data sources.
+
+---
+
+## 2. **Inclusion Criteria**
+- **Purpose:** Retain only samples and features relevant to the application.  
+- **Implementation:**  
+  - Samples were included based on application-specific criteria.  
+  - Incomplete or irrelevant data were excluded.
+
+---
+
+## 3. **Missing Data Handling**
+- **Purpose:** Prevent incomplete data from biasing results.  
+- **Implementation:**  
+  - Rows with missing PPG waveform data or missing blood glucose measurements were removed.  
+  - Timestamps were verified to ensure proper temporal alignment.
+
+---
+
+## 4. **Signal Quality**
+- **Purpose:** Ensure physiological signals are valid and usable.  
+- **Implementation:**  
+  - Waveform segments were checked for expected length and numeric integrity.  
+  - Any segments containing NaNs or obvious artifacts were removed.
+
+---
+
+## 5. **Temporal Alignment**
+- **Purpose:** Match physiological signals with reference measurements.  
+- **Implementation:**  
+  - PPG waveforms were time-matched to corresponding blood glucose measurement timestamps.
+
+---
+
+## 6. **Standardization & Organization**
+- **Purpose:** Facilitate reproducibility and programmatic access.  
+- **Implementation:**  
+  - Consistent file naming (`row_<X>_case_<Y>ppg.csv`) and directory structure were enforced.
+
+---
+
+## 7. **Validation Checks**
+- **Purpose:** Verify completeness and detect processing errors.  
+- **Implementation:**  
+  - Automated scripts confirm that all expected rows exist.  
+  - Summary statistics of valid and discarded samples were generated for transparency.
+
+---
+
+## 8. **Documentation & Transparency**
+- **Purpose:** Allow users to understand and reproduce the dataset.  
+- **Implementation:**  
+  - All preprocessing and QC steps are fully documented in this repository.  
+  - Scripts are provided to reproduce the curated dataset from the raw data.
+
+---
+
+### Summary
+
+> “The dataset has been curated with strict quality control procedures, including inclusion/exclusion criteria, waveform validation, temporal alignment checks, and standardized storage. Only high-quality, time-matched PPG and clinical data are included, ensuring the dataset is reliable and ready for analysis.”
 
 
 ##
