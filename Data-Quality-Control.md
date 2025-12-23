@@ -33,7 +33,7 @@ The following quality control (QC) steps were applied to ensure the curated data
 ## 3. **Missing Data Handling**
 - **Purpose:** Prevent incomplete data from biasing results.  
 - **Implementation:**  
-  - Rows with missing PPG waveform data or missing blood glucose measurements were removed.  
+  - Cases with missing PPG waveform data or missing blood glucose measurements were removed.  
   - Timestamps were verified to ensure proper temporal alignment.
 
 ---
