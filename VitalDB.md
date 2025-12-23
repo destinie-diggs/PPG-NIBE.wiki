@@ -1,7 +1,7 @@
 # VitalDB Open Dataset
 ## Introduction
 
-The VitalDB (Vital Signs DataBase) is an open dataset created specifically to facilitate machine learning studies related to monitoring vital signs in surgical patients. 
+The VitalDB (Vital Signs DataBase) is an open dataset created specifically to facilitate machine learning studies related to monitoring vital signs in surgical patients [^1]. 
 
 This dataset contains high-resolution multi-parameter data from 6,388 cases including:
  * 486,451 waveform and numeric data tracks of 196 intraoperative monitoring parameters.
@@ -16,7 +16,7 @@ __Dataset Reliability:__ The acquisition and release of the data was approved by
 ## Dataset Structure
 <div align="center">
 
-**Table 1. Dataset Description and Sample Characteristics**
+**Table 1. Dataset Description and Sample Characteristics [^1]**
 
 </div>
 
@@ -28,9 +28,6 @@ __Dataset Reliability:__ The acquisition and release of the data was approved by
 | Sample Characteristic – Organism | *Homo sapiens*                                                                                                |
 | Sample Characteristic – Environment | Hospital                                                                                                  |
 | Sample Characteristic – Location | South Korea                                                                                                   |
-
-
-<sub><sup>Lee HC, Park Y, Yoon SB, Yang SM, Park D, Jung CW. VitalDB, a high-fidelity multi-parameter vital signs database in surgical patients. Sci Data. 2022 Jun 8;9(1):279. doi: 10.1038/s41597-022-01411-5. PMID: 35676300; PMCID: PMC9178032.</sup></sub>
 
 
 ## Step one: Action the user will take
@@ -63,3 +60,7 @@ Rinse and repeat, adding steps and tasks until the tutorial is complete
 {% comment %}
 Provide a quick recap of what has been accomplished in the quick start as a means of transitioning to next steps. Include 2-3 actionable next steps that the user take after completing the quickstart. Always link to conceptual content on the feature or product. You can also link off to other related information on docs.github.com or in GitHub Skills.
 {% endcomment %}
+
+<sub><sup>Lee HC, Park Y, Yoon SB, Yang SM, Park D, Jung CW. VitalDB, a high-fidelity multi-parameter vital signs database in surgical patients. Sci Data. 2022 Jun 8;9(1):279. doi: 10.1038/s41597-022-01411-5. PMID: 35676300; PMCID: PMC9178032.</sup></sub>
+
+[^1]: Lee HC, Park Y, Yoon SB, Yang SM, Park D, Jung CW. VitalDB, a high-fidelity multi-parameter vital signs database in surgical patients. Sci Data. 2022 Jun 8;9(1):279. doi: 10.1038/s41597-022-01411-5. PMID: 35676300; PMCID: PMC9178032.
