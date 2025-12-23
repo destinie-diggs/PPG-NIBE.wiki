@@ -20,6 +20,7 @@ The acquisition and release of the data was approved by the Institutional Review
 
 * This structure allows comprehensive access to perioperative patient data and corresponding physiological signals.
 
+##
 
 <div align="center">
 
@@ -35,7 +36,7 @@ The acquisition and release of the data was approved by the Institutional Review
 
 ##
 
-### Time-matching
+### Time-matching:
 Among the parameters, “casestart” is the time the patient’s case file recording started, and the value is always “0”. All time-series data in the VitalDB dataset is anonymized in seconds using the casestart time as a reference point. 
 
 ##
