@@ -1,6 +1,6 @@
 #Page Navigation
 * [[Home]]
-* [[VitalDB Open Dataset]]
+* [[VitalDB-Dataset]]
 * PPG-NIBE
-    * [[Data Selection]]
-    * [[Data Quality Control]]
+    * [[Data-Selection]]
+    * [[Data-Quality-Control]]
