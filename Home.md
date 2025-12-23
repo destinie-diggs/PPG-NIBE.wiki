@@ -5,6 +5,7 @@
 * PPG-NIBE
     * [[Data-Selection]]
     * [[Data-Quality-Control]]
+    * [[Data-Curation-Pipeline]]
 
 <div align="center">
 
