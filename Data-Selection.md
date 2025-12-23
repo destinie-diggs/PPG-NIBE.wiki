@@ -21,7 +21,9 @@ metabolic context of diabetes and its impact on an individual’s
 blood
 
 [1] Sara Lombardi, Leonardo Bocchi, and Piergiorgio Francia. 2024. Photoplethys- mography and artificial intelligence for blood glucose level estimation in diabetic patients: A scoping review. IEEE Access 12 (2024), 178982–178996.
+
 [2] Luke Young, Danling Wang, and Na Gong. 2025. Low-Cost Wearable Edge-AI Device for Diabetes Management. In Proceedings of the Great Lakes Symposium on VLSI 2025 (GLSVLSI '25). Association for Computing Machinery, New York, NY, USA, 238–244. https://doi.org/10.1145/3716368.3735270
+
 [3] Monte-Moreno E. Non-invasive estimate of blood glucose and blood pressure from a photoplethysmograph by means of machine learning techniques. Artif Intell Med. 2011 Oct;53(2):127-38. doi: 10.1016/j.artmed.2011.05.001. Epub 2011 Jun 22. PMID: 21696930.
 
 ### Time-matching
