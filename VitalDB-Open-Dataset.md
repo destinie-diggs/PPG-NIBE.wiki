@@ -41,4 +41,4 @@ Among the parameters, “casestart” is the time the patient’s case file reco
 ## References
 [1] Lee HC, Park Y, Yoon SB, Yang SM, Park D, Jung CW. VitalDB, a high-fidelity multi-parameter vital signs database in surgical patients. Sci Data. 2022 Jun 8;9(1):279. doi: 10.1038/s41597-022-01411-5. PMID: 35676300; PMCID: PMC9178032.
 
-[<< Previous Page](Home) | [Next Page >>](Data Selection)
+[<< Previous Page](Home) | [Next Page >>][[Data Selection]]
