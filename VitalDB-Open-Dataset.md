@@ -32,9 +32,7 @@ __Dataset Reliability:__ The acquisition and release of the data was approved by
 | **Contents / Notes**        | - `caseid` and `subjectid`<br>- 72 clinical parameters: case info, demographics, outcomes, pre-op labs, surgery/anesthesia data | - 928,448 time-series entries for 34 blood tests<br>- Each row: `caseid`, `dt` (relative time in seconds), `name`, `result` | - Each row: `caseid`, `tname` (Device/Parameter), `tid` (40-digit unique identifier)<br>- `tid` used to access the data track | - Stored as separate CSV files<br>- Numeric tracks: Heart Rate, Blood Pressure, Body Temperature<br>- Waveform tracks: EEG, ECG, PPG |
 | **Scale / Usage**           | Used to link clinical context to biosignal data.                                                     | Serves as ground-truth reference for modeling and analysis.                                           | Enables locating and extracting individual waveform or numeric tracks.                                  | Total of 486,451 tracks across all cases; up to 12 waveform and 184 numeric tracks per patient.      |
 
-##
-
-### Time-matching:
+## Time-matching:
 Among the parameters, “casestart” is the time the patient’s case file recording started, and the value is always “0”. All time-series data in the VitalDB dataset is anonymized in seconds using the casestart time as a reference point. 
 
 ##
