@@ -5,7 +5,7 @@ For the curation of the PPG-NIBE dataset, an application-specific data selection
 
 ##
 ### Selected Data
-For each case the following data was chosen based on relevancy.
+For each case the following data was chosen based on relevancy to PPG-based NIBE.
 
 | Data Element            | Description                                                                                                                         | Purpose / Rationale                                                                                                   |
 |-------------------------|-------------------------------------------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------|
