@@ -1,13 +1,5 @@
 # VitalDB Open Dataset
 ---
-
-{% comment %}
-Follow the guidelines in https://docs.github.com/contributing/writing-for-github-docs/content-model#quickstart to write this article.
-For product version instructions, see https://github.com/github/docs/tree/main/content#versions.
-The entire quickstart should be about 600 words long or take about five minutes to read.
-Remove these comments from your article file when you're done writing
-{% endcomment %}
-
 ## Introduction
 
 {% comment %}
