@@ -3,7 +3,7 @@ The dataset has been curated with strict quality control procedures, including i
 
 Only high-quality, time-matched PPG and clinical data are included, ensuring the dataset is reliable and ready for analysis.
 
-## Quality Control for Curated Dataset
+### Quality Control for Curated Dataset
 The following quality control (QC) steps were applied to ensure the curated dataset is reliable, consistent, and reproducible.
 
 ### 1. **Data Provenance**
@@ -12,11 +12,15 @@ The following quality control (QC) steps were applied to ensure the curated data
   - All data were obtained from the published VitalDB dataset.  
   - Each case is identified by a unique `caseid` to guarantee correct matching across data sources.
 
+##
+
 ### 2. **Inclusion Criteria**
 - **Purpose:** Retain only samples and features relevant to the application.  
 - **Implementation:**  
   - Samples were included based on application-specific criteria.  
   - Incomplete or irrelevant data were excluded.
+
+##
 
 ### 3. **Missing Data Handling**
 - **Purpose:** Prevent incomplete data from biasing results.  
@@ -24,7 +28,7 @@ The following quality control (QC) steps were applied to ensure the curated data
   - Cases with missing PPG waveform data or missing blood glucose measurements were removed.  
   - Timestamps were verified to ensure proper temporal alignment.
 
----
+##
 
 ### 4. **Signal Quality**
 - **Purpose:** Ensure physiological signals are valid and usable.  
