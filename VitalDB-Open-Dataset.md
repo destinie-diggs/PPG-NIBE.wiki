@@ -29,11 +29,11 @@ __Dataset Reliability:__ The acquisition and release of the data was approved by
 
 ##
 ### Dataset Structure/Organization
-VitalDB is organized into **three main files**, each containing data for all cases: 
-* **clinical information**, 
-* **laboratory results**, 
-* and **track list**. 
-In addition, individual **track data** files are provided for each signal or numeric channel. This structure allows comprehensive access to perioperative patient data and corresponding physiological signals.
+* VitalDB is organized into **three main files**, each containing data for all cases: **clinical information**, **laboratory results**, and **track list**. 
+
+* In addition, individual **track data** files are provided for each signal or numeric channel.
+
+* This structure allows comprehensive access to perioperative patient data and corresponding physiological signals.
 
 | Attribute / File Type       | Clinical Information                                                                                   | Laboratory Results                                                                                      | Track List                                                                                               | Track Data                                                                                              |
 |-----------------------------|-------------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------|
