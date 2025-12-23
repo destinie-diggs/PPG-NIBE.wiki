@@ -6,11 +6,6 @@ Only high-quality, time-matched PPG and clinical data are included, ensuring the
 ## Quality Control Assurances
 The following quality control (QC) steps were applied to ensure the curated dataset is reliable, consistent, and reproducible.
 
-| Attribute | Data Provenance | Inclusion Criteria | Missing Data Handling | Signal Quality | Temporal Alignment | Standardization & Organization | Validation Checks | Documentation & Transparency |
-|-----------|-----------------|-----------------|--------------------|---------------|-----------------|------------------------------|-----------------|-----------------------------|
-| **Purpose** | Ensure data reliability and traceability. | Retain only samples and features relevant to the application. | Prevent incomplete data from biasing results. | Ensure physiological signals are valid and usable. | Match physiological signals with reference measurements. | Facilitate reproducibility and programmatic access. | Verify completeness and detect processing errors. | Allow users to understand and reproduce the dataset. |
-| **Implementation** | All data were obtained from the published VitalDB dataset. Each case is identified by a unique `caseid` to guarantee correct matching across data sources. | Samples were included based on application-specific criteria. Incomplete or irrelevant data were excluded. | Cases with missing PPG waveform data or missing blood glucose measurements were removed. Timestamps were verified to ensure proper temporal alignment. | Waveform segments were checked for expected length and numeric integrity. Any segments containing NaNs or obvious artifacts were removed. | PPG waveforms were time-matched to corresponding blood glucose measurement timestamps. | Consistent file naming (`row_<X>_case_<Y>ppg.csv`) and directory structure were enforced. | Automated scripts confirm that all expected rows exist. Summary statistics of valid and discarded samples were generated for transparency. | All preprocessing and QC steps are fully documented in this repository. Scripts are provided to reproduce the_
-
 ### 1. **Data Provenance**
 - **Purpose:** Ensure data reliability and traceability.  
 - **Implementation:**  
@@ -72,6 +67,12 @@ The following quality control (QC) steps were applied to ensure the curated data
   - Scripts are provided to reproduce the curated dataset from the raw data.
 
 ##
+
+| Attribute | Data Provenance | Inclusion Criteria | Missing Data Handling | Signal Quality | Temporal Alignment | Standardization & Organization | Validation Checks | Documentation & Transparency |
+|-----------|-----------------|-----------------|--------------------|---------------|-----------------|------------------------------|-----------------|-----------------------------|
+| **Purpose** | Ensure data reliability and traceability. | Retain only samples and features relevant to the application. | Prevent incomplete data from biasing results. | Ensure physiological signals are valid and usable. | Match physiological signals with reference measurements. | Facilitate reproducibility and programmatic access. | Verify completeness and detect processing errors. | Allow users to understand and reproduce the dataset. |
+| **Implementation** | All data were obtained from the published VitalDB dataset. Each case is identified by a unique `caseid` to guarantee correct matching across data sources. | Samples were included based on application-specific criteria. Incomplete or irrelevant data were excluded. | Cases with missing PPG waveform data or missing blood glucose measurements were removed. Timestamps were verified to ensure proper temporal alignment. | Waveform segments were checked for expected length and numeric integrity. Any segments containing NaNs or obvious artifacts were removed. | PPG waveforms were time-matched to corresponding blood glucose measurement timestamps. | Consistent file naming (`row_<X>_case_<Y>ppg.csv`) and directory structure were enforced. | Automated scripts confirm that all expected rows exist. Summary statistics of valid and discarded samples were generated for transparency. | All preprocessing and QC steps are fully documented in this repository. Scripts are provided to reproduce the_
+
 
 ### References
 [1] Lombardi, S., Bocchi, L., and Francia, P. 2024. Photoplethysmography and artificial intelligence for blood glucose level estimation in diabetic patients: A scoping review. IEEE Access, 12, 178982–178996. doi: 10.1109/ACCESS.2024.3508467
