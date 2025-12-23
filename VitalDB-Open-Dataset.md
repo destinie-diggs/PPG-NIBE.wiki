@@ -40,7 +40,7 @@ VitalDB is organized into 3 main files each holding data for all cases: clinical
 * __Track list__ - each row consists of a case identifier (caseid), data track name (tname; Device name/Parameter name), and a 40-digit hexadecimal track identifier (tid) that is a unique address for an individual data track. 
     * This file is used to locate the tid for each data track for everycase. The tid then can be used to access the corresponding data track.
 
-Every case has 
+There are 486,451 data tracks across all cases each data track is stored as time series data in its own csv file. 
 * __Track data__ -  Vital signs data includes up to 12 waveform and 184 numeric data tracks acquired from multiple anesthesia devices applied to patients during surgery.
     * Numeric data track examples: Heart Rate, Systolic and Diastolic Blood Pressure, Body Temperature.
     * Waveform data track examples: EEG, ECG, PPG.
