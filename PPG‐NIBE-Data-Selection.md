@@ -2,16 +2,6 @@
 
 For the curation of the PPG-NIBE dataset, an application-specific data selection and curation process was employed to construct a focused sub-dataset from the original VitalDB Dataset. Features were selected based on domain relevance, signal availability, and data quality, with explicit inclusion and exclusion criteria applied to ensure consistency and reproducibility.
 
-__Dataset Collection:__ The data was obtained from non-cardiac (general, thoracic, urological, and gynecological) surgery patients who underwent routine or emergency operation at Seoul National University Hospital, Seoul, Korea from Aug 2016 to Jun 2017. 
-  
-
-## 
-<div align="center">
-
-**Table 1. Dataset Description and Sample Characteristics [1]**
-
-</div>
-
 
 ##
 ### Selected Data
