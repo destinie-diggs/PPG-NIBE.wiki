@@ -34,11 +34,11 @@ __Dataset Reliability:__ The acquisition and release of the data was approved by
 
 * Clinical Information - patient-related perioperative data to help interpret biosignal data. This file consists of caseid and subjected, and 72 clinical parameters including case file information, demographic data, outcomes, preoperative laboratory data, and surgery and anesthesia related data.
 * Track list - each row consists of a case identifier (caseid), data track name (tname; Device name/Parameter name), and a 40-digit hexadecimal track identifier (tid) that is a unique address for an individual data track. 
-** This file is used to locate the tid for each data track for everycase. The tid then can be used to access the corresponding data track.
+    * This file is used to locate the tid for each data track for everycase. The tid then can be used to access the corresponding data track.
  
 * Track data -  Vital signs data includes up to 12 waveform and 184 numeric data tracks acquired from multiple anesthesia devices applied to patients during surgery. The total number of data tracks is 486,451 (average 87, range 16–129).  Each case file contains an average of 2.8 million data points.
-** Numeric data track examples: Heart Rate, Systolic and Diastolic Blood Pressure, Body Temperature.
-** Waveform data track examples: EEG, ECG, PPG.
+    * Numeric data track examples: Heart Rate, Systolic and Diastolic Blood Pressure, Body Temperature.
+    * Waveform data track examples: EEG, ECG, PPG.
 
 * Laboratory results - file contains 928,448 time-series data for 34 blood tests from 3 months before surgery to 3 months after surgery. Laboratory results are provided as a list of case identifier (caseid), blood test time (dt), test name (name), and value (result) for each test. Since the test time is a relative time expressed in seconds with the cases start time as a reference point, preoperative tests have negative time values.
 
