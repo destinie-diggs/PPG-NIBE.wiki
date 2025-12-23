@@ -31,9 +31,9 @@ __Dataset Reliability:__ The acquisition and release of the data was approved by
 ### Dataset Structure/Organization
 VitalDB is organized into **three main files**, each containing data for all cases: **clinical information**, **laboratory results**, and **track list**. In addition, individual **track data** files are provided for each signal or numeric channel. This structure allows comprehensive access to perioperative patient data and corresponding physiological signals.
 
----
+### File Structure
 
-## 1. **Clinical Information**
+### 1. **Clinical Information**
 - **Purpose:** Provides patient-related perioperative data to help interpret biosignal recordings.  
 - **Contents:**  
   - `caseid` and `subjectid`  
@@ -44,9 +44,9 @@ VitalDB is organized into **three main files**, each containing data for all cas
     - Preoperative laboratory data  
     - Surgery and anesthesia-related data
 
----
+##
 
-## 2. **Laboratory Results**
+### 2. **Laboratory Results**
 - **Purpose:** Contains longitudinal blood test data spanning from 3 months before surgery to 3 months after surgery.  
 - **Contents:**  
   - 928,448 time-series data points for 34 blood tests  
@@ -56,9 +56,9 @@ VitalDB is organized into **three main files**, each containing data for all cas
     - `name` — blood test name  
     - `result` — measured value  
 
----
+##
 
-## 3. **Track List**
+### 3. **Track List**
 - **Purpose:** Provides a catalog of all data tracks for every case.  
 - **Contents:**  
   - Each row includes:  
@@ -67,9 +67,9 @@ VitalDB is organized into **three main files**, each containing data for all cas
     - `tid` — 40-digit hexadecimal track identifier, a unique address for each data track  
 - **Usage:** The `tid` can be used to access the corresponding time-series data for that track.
 
----
+##
 
-## 4. **Track Data**
+### 4. **Track Data**
 - **Scale:** There are **486,451 data tracks** across all cases.  
 - **Purpose:** Contains the time-series waveform and numeric data for each track.  
 - **Organization:**  
