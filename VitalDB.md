@@ -30,13 +30,13 @@ __Dataset Reliability:__ The acquisition and release of the data was approved by
 | Sample Characteristic – Location | South Korea                                                                                                   |
 
 
-## Dataset Structure
+## Dataset Structure/Organization
+ 
 
-{% comment %}
-In one sentence, describe what the user will do in this step
-Steps should break down the tasks the user will complete in sequential order
-Avoid replicating conceptual information that is covered elsewhere, provide inline links instead. Only include conceptual information unique to this use case.
-{% endcomment %}
+* Clinical Information 
+* Track list
+* Track data
+* Laboratory results
 
 ### Task chunk
 
