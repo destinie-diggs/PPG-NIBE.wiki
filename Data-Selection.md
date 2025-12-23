@@ -20,11 +20,9 @@ which plays a crucial role in model performance due to the broader
 metabolic context of diabetes and its impact on an individual’s
 blood
 
-[1] Sara Lombardi, Leonardo Bocchi, and Piergiorgio Francia. 2024. Photoplethys- mography and artificial intelligence for blood glucose level estimation in diabetic patients: A scoping review. IEEE Access 12 (2024), 178982–178996.
-
-[2] Luke Young, Danling Wang, and Na Gong. 2025. Low-Cost Wearable Edge-AI Device for Diabetes Management. In Proceedings of the Great Lakes Symposium on VLSI 2025 (GLSVLSI '25). Association for Computing Machinery, New York, NY, USA, 238–244. https://doi.org/10.1145/3716368.3735270
-
-[3] Monte-Moreno E. Non-invasive estimate of blood glucose and blood pressure from a photoplethysmograph by means of machine learning techniques. Artif Intell Med. 2011 Oct;53(2):127-38. doi: 10.1016/j.artmed.2011.05.001. Epub 2011 Jun 22. PMID: 21696930.
+[1] S. Lombardi, L. Bocchi, and P. Francia, “Photoplethysmography and artificial intelligence for blood glucose level estimation in diabetic patients: A scoping review,” IEEE Access, vol. 12, pp. 178982–178996, 2024.
+[2] L. Young, D. Wang, and N. Gong, “Low-cost wearable edge-AI device for diabetes management,” in Proceedings of the Great Lakes Symposium on VLSI (GLSVLSI ’25), New York, NY, USA: ACM, 2025, pp. 238–244, doi: 10.1145/3716368.3735270.
+[3] E. Monte-Moreno, “Non-invasive estimate of blood glucose and blood pressure from a photoplethysmograph by means of machine learning techniques,” Artificial Intelligence in Medicine, vol. 53, no. 2, pp. 127–138, Oct. 2011, doi: 10.1016/j.artmed.2011.05.001.
 
 ### Time-matching
 Among the parameters, “casestart” is the time the patient’s case file recording started, and the value is always “0”. All time-series data in the VitalDB dataset is anonymized in seconds using the casestart time as a reference point. 
