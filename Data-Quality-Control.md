@@ -14,7 +14,7 @@ The following quality control (QC) steps were applied to ensure the curated data
 
 ---
 
-## 1. **Data Provenance**
+### 1. **Data Provenance**
 - **Purpose:** Ensure data reliability and traceability.  
 - **Implementation:**  
   - All data were obtained from the published VitalDB dataset.  
@@ -22,7 +22,7 @@ The following quality control (QC) steps were applied to ensure the curated data
 
 ---
 
-## 2. **Inclusion Criteria**
+### 2. **Inclusion Criteria**
 - **Purpose:** Retain only samples and features relevant to the application.  
 - **Implementation:**  
   - Samples were included based on application-specific criteria.  
@@ -30,7 +30,7 @@ The following quality control (QC) steps were applied to ensure the curated data
 
 ---
 
-## 3. **Missing Data Handling**
+### 3. **Missing Data Handling**
 - **Purpose:** Prevent incomplete data from biasing results.  
 - **Implementation:**  
   - Cases with missing PPG waveform data or missing blood glucose measurements were removed.  
@@ -38,7 +38,7 @@ The following quality control (QC) steps were applied to ensure the curated data
 
 ---
 
-## 4. **Signal Quality**
+### 4. **Signal Quality**
 - **Purpose:** Ensure physiological signals are valid and usable.  
 - **Implementation:**  
   - Waveform segments were checked for expected length and numeric integrity.  
@@ -46,21 +46,21 @@ The following quality control (QC) steps were applied to ensure the curated data
 
 ---
 
-## 5. **Temporal Alignment**
+### 5. **Temporal Alignment**
 - **Purpose:** Match physiological signals with reference measurements.  
 - **Implementation:**  
   - PPG waveforms were time-matched to corresponding blood glucose measurement timestamps.
 
 ---
 
-## 6. **Standardization & Organization**
+### 6. **Standardization & Organization**
 - **Purpose:** Facilitate reproducibility and programmatic access.  
 - **Implementation:**  
   - Consistent file naming (`row_<X>_case_<Y>ppg.csv`) and directory structure were enforced.
 
 ---
 
-## 7. **Validation Checks**
+### 7. **Validation Checks**
 - **Purpose:** Verify completeness and detect processing errors.  
 - **Implementation:**  
   - Automated scripts confirm that all expected rows exist.  
@@ -68,7 +68,7 @@ The following quality control (QC) steps were applied to ensure the curated data
 
 ---
 
-## 8. **Documentation & Transparency**
+### 8. **Documentation & Transparency**
 - **Purpose:** Allow users to understand and reproduce the dataset.  
 - **Implementation:**  
   - All preprocessing and QC steps are fully documented in this repository.  
