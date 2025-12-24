@@ -11,7 +11,7 @@ This page documents each pipeline script, what it does, why samples were exclude
 | **5. Reduce window to ±4 min** | 347 (previously excluded) | Attempt recovery with shorter window | **141 recovered** (±4-min PPG) | Same naming scheme for recovered files | 8 min @ 500 Hz → 240,000 rows |
 
 
-##Detailed pipeline 
+## Detailed pipeline 
 
 ## Script 1 — Gather Lab Glucose Data
 
