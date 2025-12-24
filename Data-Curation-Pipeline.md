@@ -23,7 +23,10 @@ For all 8847 samples, the following data was included: BG value, dt for BG recor
 labs_and_demographics.csv file
 For all 8847 samples, the following data was included: BG value, dt for BG recording time, caseend time, opstart, opend, age, sex, preop_dm, bmi, height, and weight.
 
-
-
-
-Only the ones 
+### Script 3: Add PPG Track ID.
+* Next in order to find the PPG waveform data track the corresponding track id is needed.
+* There are 486,451 data tracks from all cases each with a unique 40 digit hex identifier code.
+* PPG data track is labeled as SNUADC/PLETH.
+* In order to add the corresponding PPG Data for each sample, the tracklist file must be searched to match the sample's caseid and find the trackid for the SNUADC/PLETH waveform.
+* 1257 sample out of the 8847 samples had to be thrown out due to having no recorded PPG data.
+* Therewere 7590 samples remaining from 
