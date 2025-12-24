@@ -48,7 +48,6 @@ recorded within the surgical case recording window.
   - `dt < 0` (recorded before case start / operation day)
   - `dt > caseend` (recorded after case end / operation day)
 
----
 
 ## Script 2 — Add Case Data and Demographics
 
@@ -71,7 +70,6 @@ Attach patient demographics and clinical metadata to each BG sample.
 **Result**
 - 8,847 samples (unchanged)
 
----
 
 ## Script 3 — Add PPG Track Identifier
 
@@ -106,7 +104,6 @@ Identify the PPG waveform track (`SNUADC/PLETH`) associated with each case.
 - Missing values are retained as blanks
 - Absolute timestamps are reconstructed using the time interval and sampling rate
 
----
 
 ## Script 4 — Extract PPG Waveforms (±8 minutes)
 
@@ -139,7 +136,6 @@ Attempt to recover samples excluded in Script 4 by using a shorter window.
 - 141 of 347 excluded samples recovered
 - Remaining 206 samples permanently excluded
 
----
 
 ## Reproducibility Notes
 
