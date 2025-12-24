@@ -12,11 +12,15 @@ In order to understand the pipeline and case/sample inclusion exclusion scheme i
     * The following samples had to be omitted because they were outside of the case recording time.
         * Samples with a negative dt were taken before the day of operation/recording.
         * Samples with a dt higher than case time were taken after the day of operation/recording.
+#### Result: 
+labs_gluc_only_2.csv file
+For all 8847 samples, the following data was included: BG value, dt for BG recording time, and caseend time.
 
 ### Script 2: Add case data and demographics for every BG sample.
 * For each sample, patient demographic and relevant clinical data was added. 
-* Caseend, opstart, opend, age, sex, preop_dm, bmi, height, and weight.
-.
+    * Opstart, opend, age, sex, preop_dm, bmi, height, and weight.
+* Since 
+
 
 
 
