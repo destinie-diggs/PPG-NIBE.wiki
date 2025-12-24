@@ -41,7 +41,7 @@ recorded within the surgical case recording window.
 **Result**
 - 35,358 → 8,847 samples
 
-### Rationale for Omissions
+**Rationale for Omissions**
 - Some BG samples in VitalDB are recorded up to ~3 months before or after the operation day
 - Only BG samples recorded during the operation day are usable because PPG waveform data are only recorded within the case time window
 - Omitted samples include:
@@ -94,11 +94,11 @@ Identify the PPG waveform track (`SNUADC/PLETH`) associated with each case.
 **Result**
 - 8,847 → 7,590 samples
 
-### Rationale
+**Rationale for inclusion**
 - Prior VitalDB NIBP literature indicates BG levels remain stable for ±8 minutes around the sampling time
 - PPG within this window is expected to be representative of the BG measurement
 
-### VitalDB Waveform Format Notes
+**VitalDB Waveform Format Notes**
 - Waveform tracks store:
   - Start time (0)
   - Time interval
