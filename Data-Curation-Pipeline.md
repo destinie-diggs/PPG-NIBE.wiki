@@ -1,5 +1,7 @@
 This page documents each pipeline script, what it does, why samples were excluded, and the exact output produced (file names, sample counts, and key columns). To understand inclusion/exclusion rules below consult the [VitalDB dataset organization](VitalDB-Dataset).
 
+## Pipeline Summary Table
+
 | Script | Input count | Removed / Why | Output count | Output file(s) | Key columns / output contents |
 |-------|-------------|---------------|--------------|----------------|--------------------------------|
 | **1. Gather BG** | 35,358 BG samples (6,388 cases) | Samples outside case time (`dt < 0` or `dt > caseend`) | **8,847** samples (3,297 cases) | `labs_gluc_only_2.csv` | `caseid`, `BG value`, `dt`, `caseend` |
