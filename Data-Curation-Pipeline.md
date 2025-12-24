@@ -30,3 +30,6 @@ For all 8847 samples, the following data was included: BG value, dt for BG recor
 * In order to add the corresponding PPG Data for each sample, the tracklist file must be searched to match the sample's caseid and find the trackid for the SNUADC/PLETH waveform.
 * 1,257 sample out of the 8,847 samples had to be thrown out due to having no recorded PPG data.
 * Therewere 7,590 samples remaining from 3,101 cases.
+#### Result: 
+labs_and_demographics2.csv file
+For all 7,590 samples, the previous data was included plus the PPG tid.
