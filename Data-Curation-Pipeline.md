@@ -53,3 +53,7 @@ For all 7,590 samples, the previous data was included plus the PPG tid.
 
 * Each file holds 480,000 rows of PPG data and is approximately 4.2MB.
 
+### Script 5: For thrown out samples reduce to 8 mins.
+* This script is used to verify how many samples were thrown out, and attempts to add them by reducing the sample time from +/- 8 mins to +/- 4 minutes.
+* Out of the 347 samples thrown out, 141 were recovered with only 8 total minutes of PPG waveform data. 
+
