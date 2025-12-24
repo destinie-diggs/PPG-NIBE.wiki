@@ -17,9 +17,11 @@ labs_gluc_only_2.csv file
 For all 8847 samples, the following data was included: BG value, dt for BG recording time, and caseend time.
 
 ### Script 2: Add case data and demographics for every BG sample.
-* For each sample, patient demographic and relevant clinical data was added. 
+* For each sample, patient demographic and relevant clinical data was added from the clinical information file. 
     * Opstart, opend, age, sex, preop_dm, bmi, height, and weight.
-* Since 
+#### Result: 
+labs_and_demographics.csv file
+For all 8847 samples, the following data was included: BG value, dt for BG recording time, caseend time, opstart, opend, age, sex, preop_dm, bmi, height, and weight.
 
 
 
