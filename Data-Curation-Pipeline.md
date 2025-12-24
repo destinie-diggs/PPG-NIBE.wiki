@@ -188,6 +188,103 @@ Attempt to recover samples discarded in Script 4 by reducing the PPG extraction 
 - Each file contains 480,000 rows
 
 ---
+---
+
+---
+
+## Script 1 — Gather Lab Glucose Data
+
+**Purpose**
+Extract all blood glucose (BG) measurements from VitalDB and retain only those
+recorded within the surgical case recording window.
+
+**Input**
+- Raw VitalDB laboratory results
+
+**Output**
+- `labs_gluc_only_2.csv`
+
+**Output rows**
+- One row per valid BG sample
+
+**Key columns**
+- `caseid`
+- `BG`
+- `dt` (seconds relative to case start)
+- `caseend`
+
+**Inclusion criteria**
+- `0 ≤ dt ≤ caseend`
+
+**Result**
+- 35,358 → 8,847 samples
+
+---
+
+## Script 2 — Add Case Data and Demographics
+
+**Purpose**
+Attach patient demographics and clinical metadata to each BG sample.
+
+**Input**
+- `labs_gluc_only_2.csv`
+- VitalDB clinical summary files
+
+**Output**
+- `labs_and_demographics.csv`
+
+**Key columns added**
+- `opstart`, `opend`
+- `age`, `sex`
+- `preop_dm`
+- `bmi`, `height`, `weight`
+
+**Result**
+- 8,847 samples (unchanged)
+
+---
+
+## Script 3 — Add PPG Track Identifier
+
+**Purpose**
+Identify the PPG waveform track (`SNUADC/PLETH`) associated with each case.
+
+**Input**
+- `labs_and_demographics.csv`
+- VitalDB tracklist
+
+**Output**
+- `labs_and_demographics2.csv`
+
+**Key columns added**
+- `ppg_trackid`
+
+**Exclusion**
+- Samples without a `SNUADC/PLETH` track are removed
+
+**Result**
+- 8,847 → 7,590 samples
+
+---
+
+## Script 4 — Extract PPG Waveforms (±8 minutes)
+
+**Purpose**
+Extract a time-matched PPG waveform window centered on each BG measurement.
+
+**Window**
+- ±8 minutes around BG `dt` (16 minutes total)
+
+**Sampling rate**
+- 500 Hz
+
+**Input**
+- `labs_and_demographics2.csv`
+- PPG waveform tracks
+
+**Output**
+- One CSV per sample:
+
 
 ## Script 5 — Recovery Using ±4 Minute Window
 
