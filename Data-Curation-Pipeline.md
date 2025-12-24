@@ -36,9 +36,17 @@ For all 7,590 samples, the previous data was included plus the PPG tid.
 
 ### Script 4: Gather PPG Data
 * Using trackid grab 16 minutes of time matched PPG data for each sample.
-* Previous research using VitalDB for NIBE, confirmed that the BGL did not change 8 minutes before and after the dt point, so the BG level remained constant during that time window [1].
+* Literature using VitalDB for NIBE found that the BGL did not change 8 minutes before and after the dt point, so the BG level remained constant during that time window [1]. 
 * Therefore PPG data taken +/- 8 mins of the glucose sample provides stable correlated data.
 * To ensure time matched PPG windows to the glucose dt time, the data track format from VitalDB had to be considered.
     * In the PPG waveform data track from VitalDB, the time column has only three values: start time (0), time interval, and end time [2]. 
     * The times of the waveform data track can be calculated in monotonic increments using the time interval value. Unlike the numeric data track, missing values are not removed but left blank in the waveform data track [2].
     * So the time interval value along with the sampling rate was used to calculate the start and end windows needed. 
+* Some samples did not have valid PPG data within +/- 8 minutes of the dt time so they had to be thrown out.
+* 347 samples from 347 unique cases were thrown out due to invalid PPG data for the time window.
+* 7,146 samples remain.
+
+#### Results
+For all 7,146 samples, 16 minutes of time-series PPG data was collected and saved to a csv file.
+These files were named row_[x]_case[y]_ppg.csv, rows based on the sample index in the labs_and_demographics2.csv and case the samples corresponding case.
+
