@@ -47,6 +47,9 @@ For all 7,590 samples, the previous data was included plus the PPG tid.
 * 7,146 samples remain.
 
 #### Results
-For all 7,146 samples, 16 minutes of time-series PPG data was collected and saved to a csv file.
-These files were named row_[x]_case[y]_ppg.csv, rows based on the sample index in the labs_and_demographics2.csv and case the samples corresponding case.
+* For all 7,146 samples, 16 minutes of time-series PPG data sampled at 500Hz was collected and saved to a csv file.
+
+* These files were named row_[x]_case[y]_ppg.csv, rows based on the sample index in the labs_and_demographics2.csv and case the samples corresponding case.
+
+* Each file holds 480,000 rows of PPG data and is approximately 4.2MB.
 
