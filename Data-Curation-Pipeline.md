@@ -1,11 +1,12 @@
 This page documents each pipeline script, what it does, why samples were excluded, and the exact output produced (file names, sample counts, and key columns). To understand inclusion/exclusion rules below consult the [VitalDB dataset organization](VitalDB-Dataset).
 
-Raw VitalDB lab results  (35,358 BG samples) 
-    └─ Script 1 → labs_gluc_only_2.csv (8,847 samples)
-        └─ Script 2 → labs_and_demographics.csv (8,847 samples)
-            └─ Script 3 → labs_and_demographics2.csv (7,590 samples)
-                └─ Script 4 → per-sample PPG CSVs (7,146 samples)
-                    └─ Script 5 → recovers 141 of previously thrown-out samples (±4 min)
+| Script | Input count | Removed / Why | Output count | Output file(s) | Key columns / output contents |
+|-------|-------------|---------------|--------------|----------------|--------------------------------|
+| **1. Gather BG** | 35,358 BG samples (6,388 cases) | Samples outside case time (`dt < 0` or `dt > caseend`) | **8,847** samples (3,297 cases) | `labs_gluc_only_2.csv` | `caseid`, `BG value`, `dt`, `caseend` |
+| **2. Add demographics** | 8,847 | — | **8,847** | `labs_and_demographics.csv` | + `opstart`, `opend`, `age`, `sex`, `preop_dm`, `bmi`, `height`, `weight` |
+| **3. Add PPG track ID** | 8,847 | 1,257 samples without `SNUADC/PLETH` PPG track | **7,590** samples (3,101 cases) | `labs_and_demographics2.csv` | + `ppg_trackid` |
+| **4. Gather PPG (±8 min)** | 7,590 | 347 samples with invalid or missing ±8-minute PPG windows | **7,146** | Per-sample CSVs: `row_[x]_case[y]_ppg.csv` | 16 min @ 500 Hz → 480,000 rows per file |
+| **5. Reduce window to ±4 min** | 347 (previously excluded) | Attempt recovery with shorter window | **141 recovered** (±4-min PPG) | Same naming scheme for recovered files | 8 min @ 500 Hz → 240,000 rows |
 
 
 ---
