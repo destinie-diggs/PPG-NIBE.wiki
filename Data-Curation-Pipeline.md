@@ -176,3 +176,36 @@ Attempt to recover samples discarded in Script 4 by reducing the PPG extraction 
 ### Results
 - Recovered samples: **141**
 - Permanently omitted samples: **206**
+
+---
+
+
+**Validation**
+- Entire ±8-minute window must be present
+
+**Result**
+- 7,590 → 7,146 samples
+- Each file contains 480,000 rows
+
+---
+
+## Script 5 — Recovery Using ±4 Minute Window
+
+**Purpose**
+Attempt to recover samples excluded in Script 4 by using a shorter window.
+
+**Window**
+- ±4 minutes (8 minutes total)
+
+**Result**
+- 141 of 347 excluded samples recovered
+- Remaining 206 samples permanently excluded
+
+---
+
+## Reproducibility Notes
+
+- Each script is deterministic
+- Filenames encode sample identity
+- All exclusion decisions are reproducible from raw VitalDB inputs
+- Final dataset can be validated using the manifest file
