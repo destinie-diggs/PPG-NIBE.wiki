@@ -1,5 +1,6 @@
 In order to understand the pipeline and case/sample inclusion exclusion scheme it is crucial to understand the VitalDB dataset organization and collection carefully detailed in the wiki.
 
+### Script 1: Gather Lab Glucose Data
 * First all blood glucose (BG) samples were gathered from the laboratory results file.
     * There were a total of 35,358 glucose samples unevenly distributed across all 6,388 cases (some cases have more BG samples than others).
 
@@ -12,6 +13,9 @@ In order to understand the pipeline and case/sample inclusion exclusion scheme i
         * Samples with a negative dt were taken before the day of operation/recording.
         * Samples with a dt higher than case time were taken after the day of operation/recording.
 
+### Script 2: Add case data and demographics for every BG sample.
+* For each sample, patient demographic and relevant clinical data was added. 
+* Caseend, opstart, opend, age, sex, preop_dm, bmi, height, and weight.
 .
 
 
