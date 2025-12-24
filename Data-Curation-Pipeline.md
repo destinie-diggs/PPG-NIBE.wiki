@@ -33,3 +33,7 @@ For all 8847 samples, the following data was included: BG value, dt for BG recor
 #### Result: 
 labs_and_demographics2.csv file
 For all 7,590 samples, the previous data was included plus the PPG tid.
+
+### Script 4: Gather PPG Data
+* Using trackid grab 16 minutes of time matched PPG data for each sample.
+* According to vitaldb documentation and NIBE research [1] PPG data taken +/- 8 mins of the glucose sample provides stable correlated data.
