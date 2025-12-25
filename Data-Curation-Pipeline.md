@@ -127,65 +127,69 @@ Extract a time-matched PPG waveform window centered on each BG measurement.
 
 ## Script 5 — Progressive PPG Recovery Using ±7→±1 Minute Windows
 
-### Purpose
-Recover PPG samples that were excluded in Script 4 by progressively attempting shorter symmetric time windows around the glucose measurement timestamp. This approach maximizes sample recovery while ensuring that each sample is resolved using the **largest valid temporal context** available and is only saved once.
+**Purpose**  
+Recover PPG samples excluded in Script 4 by progressively attempting shorter symmetric time windows around the glucose measurement timestamp.
 
----
+**Input**
+- `labs_and_demographics2.csv`
+- VitalDB PPG waveform tracks (`SNUADC/PLETH`)
+- List of missing PPG samples identified after Script 4
 
-### Method
-1. Identify rows missing PPG data after Script 4.
-2. Iterate through PPG extraction windows in descending order:
-   - ±7, ±6, ±5, ±4, ±3, ±2, ±1 minutes (500 Hz sampling rate).
-3. For each window size:
-   - Attempt to extract time-aligned PPG data centered on the glucose timestamp (`dt`).
-   - Verify that the full window lies within the PPG track bounds.
-   - Ensure the center PPG value is non-null.
-   - Save valid samples to a window-specific directory (`PPG_<N>_minutes/`).
-   - Remove successfully recovered samples from further iterations to prevent duplication.
-4. Record all outcomes in structured CSV summary files.
+**Output**
+- `PPG_7_minutes/`
+- `PPG_6_minutes/`
+- `PPG_5_minutes/`
+- `PPG_4_minutes/`
+- `PPG_3_minutes/`
+- `PPG_2_minutes/`
+- `PPG_1_minutes/`
+- `ppg_rescue_summary_found.csv`
+- `ppg_rescue_remaining.csv`
+- `ppg_rescue_errors.csv`
+- `ppg_rescue_no_tid.csv`
 
----
+**Key operations**
+- Identify samples missing PPG data after Script 4
+- Iterate through PPG extraction windows from ±7 minutes down to ±1 minute (500 Hz sampling rate)
+- Attempt to extract time-aligned PPG centered on the glucose timestamp (`dt`)
+- Validate that the full window lies within waveform bounds and contains non-null PPG data
+- Save each successfully recovered sample at the *largest valid window size*
+- Remove recovered samples from further iterations to prevent duplication
 
-### Window Sizes Evaluated
-- ±7 minutes  
-- ±6 minutes  
-- ±5 minutes  
-- ±4 minutes  
-- ±3 minutes  
-- ±2 minutes  
-- ±1 minute  
+**Window**
+- ±7, ±6, ±5, ±4, ±3, ±2, ±1 minutes (evaluated in descending order)
 
----
+**Exclusion**
+- Samples lacking valid PPG data even at ±1 minute are excluded
+- Samples with unreadable waveform files are logged and excluded
 
-### Outputs
-- `PPG_<N>_minutes/` — recovered PPG samples grouped by window size  
-- `ppg_rescue_summary_found.csv` — mapping of recovered rows to the window size used  
-- `ppg_rescue_remaining.csv` — rows still missing after all recovery attempts  
-- `ppg_rescue_errors.csv` — rows with read or processing errors  
-- `ppg_rescue_no_tid.csv` — rows without associated PPG track IDs  
-
----
-
-### Results Summary
-| Window Size | Samples Recovered |
-|------------|------------------:|
-| ±7 minutes | 121 |
-| ±6 minutes | 11 |
-| ±5 minutes | 8 |
-| ±4 minutes | 13 |
-| ±3 minutes | 28 |
-| ±2 minutes | 32 |
-| ±1 minute  | 49 |
-
+**Result**
+- Minute 7: 121 samples recovered  
+- Minute 6: 11 samples recovered  
+- Minute 5: 8 samples recovered  
+- Minute 4: 13 samples recovered  
+- Minute 3: 28 samples recovered  
+- Minute 2: 32 samples recovered  
+- Minute 1: 49 samples recovered  
 - **Total recovered:** 262 samples  
 - **Remaining unrecovered:** 84 samples  
-- **Rows skipped (missing PPG track IDs):** 0  
-- **Errors encountered:** 1  
+- **Missing PPG track IDs:** 0 samples  
+- **Processing errors:** 1 sample  
 
----
+**Rationale for inclusion**
+- Larger temporal windows preserve more physiological context when available
+- Progressive reduction ensures maximal recovery without relaxing validity constraints
+- Assigning each sample to the largest valid window avoids over-fragmentation of data
+- Maintains reproducibility by explicitly recording the recovery window used per sample
 
-### Outcome
-This progressive window recovery strategy significantly improves data retention compared to the fixed ±4 minute approach used previously. A total of **262 samples** were successfully recovered while maintaining temporal alignment and reproducibility. The remaining unrecovered samples likely lack sufficient contiguous PPG data even at minimal window sizes.
+**VitalDB Waveform Format Notes**
+- Waveform tracks store:
+  - Start time (0)
+  - Fixed sampling interval (500 Hz)
+  - End time determined by track length
+- Missing waveform values are retained as blanks
+- Absolute timestamps are reconstructed from the sampling rate and index position
+
 
 
 
