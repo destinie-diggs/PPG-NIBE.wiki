@@ -2,13 +2,14 @@ This page documents each pipeline script, what it does, why samples were exclude
 
 ## Pipeline Summary Table
 
-| Script | Input count | Removed / Why | Output count | Output file(s) | Key columns / output contents |
-|-------|-------------|---------------|--------------|----------------|--------------------------------|
-| **1. Gather BG** | 35,358 BG samples (6,388 cases) | Samples outside case time (`dt < 0` or `dt > caseend`) | **8,847** samples (3,297 cases) | `labs_gluc_only_2.csv` | `caseid`, `BG value`, `dt`, `caseend` |
-| **2. Add demographics** | 8,847 | — | **8,847** | `labs_and_demographics.csv` | + `opstart`, `opend`, `age`, `sex`, `preop_dm`, `bmi`, `height`, `weight` |
-| **3. Add PPG track ID** | 8,847 | 1,257 samples without `SNUADC/PLETH` PPG track | **7,590** samples (3,101 cases) | `labs_and_demographics2.csv` | + `ppg_trackid` |
-| **4. Gather PPG (±8 min)** | 7,590 | 347 samples with invalid or missing ±8-minute PPG windows | **7,146** | Per-sample CSVs: `row_[x]_case[y]_ppg.csv` | 16 min @ 500 Hz → 480,000 rows per file |
-| **5. Reduce window to ±4 min** | 347 (previously excluded) | Attempt recovery with shorter window | **141 recovered** (±4-min PPG) | Same naming scheme for recovered files | 8 min @ 500 Hz → 240,000 rows |
+| Script | Input count | Removed / Why | Output count | **Cumulative samples** | Output file(s) | Key columns / output contents |
+|-------|-------------|---------------|--------------|------------------------|----------------|--------------------------------|
+| **1. Gather BG** | 35,358 BG samples (6,388 cases) | Samples outside case time (`dt < 0` or `dt > caseend`) | **8,847** samples (3,297 cases) | **8,847** | `labs_gluc_only_2.csv` | `caseid`, `BG value`, `dt`, `caseend` |
+| **2. Add demographics** | 8,847 | — | **8,847** | **8,847** | `labs_and_demographics.csv` | + `opstart`, `opend`, `age`, `sex`, `preop_dm`, `bmi`, `height`, `weight` |
+| **3. Add PPG track ID** | 8,847 | 1,257 samples without `SNUADC/PLETH` PPG track | **7,590** samples (3,101 cases) | **7,590** | `labs_and_demographics2.csv` | + `ppg_trackid` |
+| **4. Gather PPG (±8 min)** | 7,590 | 347 samples with invalid or missing ±8-minute PPG windows | **7,146** | **7,146** | Per-sample CSVs: `row_[x]_case[y]_ppg.csv` | 16 min @ 500 Hz → 480,000 rows per file |
+| **5. Progressive PPG recovery (±7→±1 min)** | 347 (previously excluded) | Samples lacking valid PPG windows even at ±1 minute | **262 recovered** (84 remain excluded) | **7,408** | `PPG_7_minutes/` … `PPG_1_minutes/`, `ppg_rescue_summary_found.csv` | 2–14 min @ 500 Hz (window-dependent), one file per recovered sample |
+
 
 
 
