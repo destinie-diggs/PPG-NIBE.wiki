@@ -199,3 +199,9 @@ Recover PPG samples excluded in Script 4 by progressively attempting shorter sym
 - Filenames encode sample identity
 - All exclusion decisions are reproducible from raw VitalDB inputs
 - Final dataset can be validated using the manifest file
+
+<div align="center">
+
+[<< Previous Page](Data-Selection) | [Next Page >>](Data-Curation-Pipeline)
+
+</div>
