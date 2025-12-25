@@ -202,6 +202,6 @@ Recover PPG samples excluded in Script 4 by progressively attempting shorter sym
 
 <div align="center">
 
-[<< Previous Page](Data-Selection) | [Next Page >>](Data-Curation-Pipeline)
+[<< Previous Page](Data-Quality-Control) | [Next Page >>]()
 
 </div>
