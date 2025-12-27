@@ -165,17 +165,17 @@ Recover PPG samples excluded in Script 4 by progressively attempting shorter sym
 - Samples with unreadable waveform files are logged and excluded
 
 **Result**
-- Minute 7: 121 samples recovered  
-- Minute 6: 11 samples recovered  
-- Minute 5: 8 samples recovered  
-- Minute 4: 13 samples recovered  
-- Minute 3: 28 samples recovered  
-- Minute 2: 32 samples recovered  
-- Minute 1: 49 samples recovered  
-- **Total recovered:** 262 samples  
-- **Remaining unrecovered:** 84 samples  
+- Minute 7: 159 samples recovered  
+- Minute 6: 12 samples recovered  
+- Minute 5: 11 samples recovered  
+- Minute 4: 16 samples recovered  
+- Minute 3: 32 samples recovered  
+- Minute 2: 39 samples recovered  
+- Minute 1: 62 samples recovered  
+- **Total recovered:** 331 samples  
+- **Remaining unrecovered:** 113 samples  
 - **Missing PPG track IDs:** 0 samples  
-- **Processing errors:** 1 sample  
+- **Processing errors:** 4 sample  
 
 **Rationale for inclusion**
 - Larger temporal windows preserve more physiological context when available
