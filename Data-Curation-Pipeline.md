@@ -26,7 +26,7 @@ recorded within the surgical case recording window.
 - Raw VitalDB laboratory results
 
 **Output**
-- `labs_gluc_only_2.csv`
+- `1_labs_glucose_filtered.csv`
 
 **Output rows**
 - One row per valid BG sample
@@ -61,7 +61,7 @@ Attach patient demographics and clinical metadata to each BG sample.
 - VitalDB clinical summary files
 
 **Output**
-- `labs_and_demographics.csv`
+- `2_labs_glucose_with_demographics.csv`
 
 **Key columns added**
 - `opstart`, `opend`
@@ -79,11 +79,11 @@ Attach patient demographics and clinical metadata to each BG sample.
 Identify the PPG waveform track (`SNUADC/PLETH`) associated with each case.
 
 **Input**
-- `labs_and_demographics.csv`
+- `2_labs_glucose_with_demographics.csv`
 - VitalDB tracklist
 
 **Output**
-- `labs_and_demographics2.csv`
+- `3_all_sample_data_with_ppg.csv`
 
 **Key columns added**
 - `ppg_trackid`
@@ -119,7 +119,7 @@ Extract a time-matched PPG waveform window centered on each BG measurement.
 - 500 Hz
 
 **Input**
-- `labs_and_demographics2.csv`
+- `3_all_sample_data_with_ppg.csv`
 - PPG waveform tracks
 
 **Output**
@@ -132,7 +132,7 @@ Extract a time-matched PPG waveform window centered on each BG measurement.
 Recover PPG samples excluded in Script 4 by progressively attempting shorter symmetric time windows around the glucose measurement timestamp.
 
 **Input**
-- `labs_and_demographics2.csv`
+- `3_all_sample_data_with_ppg.csv`
 - VitalDB PPG waveform tracks (`SNUADC/PLETH`)
 - List of missing PPG samples identified after Script 4
 
