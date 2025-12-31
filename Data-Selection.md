@@ -24,4 +24,8 @@ For each case the following data was chosen based on relevancy to PPG-based NIBE
 
 [3] Monte-Moreno, E. 2011. Non-invasive estimate of blood glucose and blood pressure from a photoplethysmograph by means of machine learning techniques. Artificial Intelligence in Medicine, 53(2), 127–138. https://doi.org/10.1016/j.artmed.2011.05.001
 
+<div align="center">
+
 [<< Previous Page](VitalDB-Dataset) | [Next Page >>](Data-Quality-Control)
+
+</div>
