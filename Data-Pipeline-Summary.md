@@ -13,3 +13,9 @@
 
 ## Script 4: 
 ### Summary File: 4_ppg_8_minutes_summary.csv
+
+<div align="center">
+
+[<< Previous Page](Data-Curation-Pipeline) | [Next Page >>](Data-Pipeline-Summary)
+
+</div>
