@@ -5,3 +5,4 @@
     * [[Data-Selection]]
     * [[Data-Quality-Control]]
     * [[Data-Curation-Pipeline]]
+    * [[Data-Pipeline-Summary]]
