@@ -57,7 +57,7 @@ recorded within the surgical case recording window.
 Attach patient demographics and clinical metadata to each BG sample.
 
 **Input**
-- `labs_gluc_only_2.csv`
+- `1_labs_glucose_filtered.csv`
 - VitalDB clinical summary files
 
 **Output**
